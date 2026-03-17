@@ -8,6 +8,7 @@
 </head>
 <body>
    <H1 class="w3-center w3-animate-top">8 Ano A</H1>
+   <!-- Div centralizada com animação e espaçamento interno -->
  <div class=" w3-center w3-animate-top w3-padding">
  <?php
  $boletim = array(
@@ -35,6 +36,7 @@
 // ao final de cada volta, exibe uma linha da tabela com as notas e a média colorida.
 // Essa atividade foi desafiadora para mim.
  foreach ($boletim as $aluno) {
+     // str_replace troca a vírgula pelo ponto em cada nota
     $nota1 = str_replace(',', '.', $aluno['1.bimestre'] ?? 0);
     $nota2 = str_replace(',', '.', $aluno['2.bimestre'] ?? 0);
     $nota3 = str_replace(',', '.', $aluno['3.bimestre'] ?? 0);
