@@ -48,7 +48,7 @@
  <?php
  $servername = "localhost";
  $username = "root";
- $password = "08000";
+ $password = "password";
  $dbname = "boletim";
  $conexao = new mysqli($servername, $username, $password, $dbname);
  if ($conexao->connect_error) {
@@ -60,7 +60,7 @@
 
  $sql = "SELECT * FROM alunoconcluinte WHERE nome LIKE '%" . $conexao->real_escape_string($busca) . "%'";
  $resultado = $conexao->query($sql);
-
+//Auxiliado por IA
  // Monta array com média calculada em PHP
  $alunos = [];
  if ($resultado != null) {
@@ -69,7 +69,7 @@
      $alunos[] = $linha;
    }
  }
-
+//Auxiliado por IA
  // Ordena pelo PHP pela média
  usort($alunos, function($a, $b) use ($ordem) {
    if ($ordem === 'asc') {
