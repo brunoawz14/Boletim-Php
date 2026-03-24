@@ -48,7 +48,7 @@
  <?php
  $servername = "localhost";
  $username = "root";
- $password = "password";
+ $password = "senha";
  $dbname = "boletim";
  $conexao = new mysqli($servername, $username, $password, $dbname);
  if ($conexao->connect_error) {
